@@ -74,9 +74,14 @@
   <img width="350px" height="250px" src="https://github.com/RioterTrov97/RioterTrov97/blob/main/assets/coder.gif" alt="riotertrov97" />
 </p>
 
-## 🌱 My Latest Projects
+## Recent Projects
 
 {{range recentRepos 3}}
 - [{{.Name}}]({{.URL}}) - {{.Description}}
 {{- end}}
 
+---
+
+<p align="center">
+  <sub>Last updated: pending<br />Refreshed daily by GitHub Actions</sub>
+</p>
