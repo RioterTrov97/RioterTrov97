@@ -76,16 +76,8 @@
 
 ## Recent Projects
 
-{{range recentRepos 5}}
+{{range recentRepos 3}}
 - [{{.Name}}]({{.URL}}) - {{.Description}}
 {{- end}}
-
-{{with recentPullRequests 5}}
-## Recent Pull Requests
-
-{{range .}}
-- [{{.Title}}]({{.URL}}) in [{{.Repo.Name}}]({{.Repo.URL}})
-{{- end}}
-{{end}}
 
 Last updated:
