@@ -80,4 +80,8 @@
 - [{{.Name}}]({{.URL}}) - {{.Description}}
 {{- end}}
 
-Last updated:
+---
+
+<p align="center">
+  <sub>Last updated: pending<br />Refreshed daily by GitHub Actions</sub>
+</p>

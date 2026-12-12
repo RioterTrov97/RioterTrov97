@@ -27,8 +27,8 @@ jobs:
 
       - name: Update timestamp
         run: |
-          DATE=$(date -u '+%Y-%m-%d %H:%M UTC')
-          sed -i "s/^Last updated:.*/Last updated: $DATE/" README.md
+          DATE=$(date -u '+%A, %d %B %Y at %H:%M UTC')
+          sed -i "s|Last updated: [^<]*|Last updated: $DATE|" README.md
 
       - name: Upload README artifact
         uses: actions/upload-artifact@v4
