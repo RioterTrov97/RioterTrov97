@@ -74,9 +74,18 @@
   <img width="350px" height="250px" src="https://github.com/RioterTrov97/RioterTrov97/blob/main/assets/coder.gif" alt="riotertrov97" />
 </p>
 
-## 🌱 My Latest Projects
+## Recent Projects
 
-{{range recentRepos 3}}
+{{range recentRepos 5}}
 - [{{.Name}}]({{.URL}}) - {{.Description}}
 {{- end}}
 
+{{with recentPullRequests 5}}
+## Recent Pull Requests
+
+{{range .}}
+- [{{.Title}}]({{.URL}}) in [{{.Repo.Name}}]({{.Repo.URL}})
+{{- end}}
+{{end}}
+
+Last updated:
