@@ -17,6 +17,25 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      # PERSONAL_GITHUB_TOKEN must be a valid, unexpired personal access token of the
+      # profile owner: a classic PAT with `read:user` and `repo`, or a fine-grained PAT
+      # with read-only Metadata and Contents on all repositories. Set it under
+      # Settings -> Secrets and variables -> Actions. The built-in GITHUB_TOKEN cannot
+      # read the user profile, which is why a PAT is needed.
+      - name: Check PERSONAL_GITHUB_TOKEN
+        env:
+          TOKEN: ${{ secrets.PERSONAL_GITHUB_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "::error::PERSONAL_GITHUB_TOKEN secret is not set; add it under Settings -> Secrets and variables -> Actions"
+            exit 1
+          fi
+          status=$(curl -s -o /dev/null -w '%{http_code}' -H "Authorization: Bearer $TOKEN" https://api.github.com/user)
+          if [ "$status" != "200" ]; then
+            echo "::error::GitHub rejected PERSONAL_GITHUB_TOKEN (HTTP $status); regenerate the PAT and update the repo secret"
+            exit 1
+          fi
+
       - name: Generate README
         uses: muesli/readme-scribe@master
         env:
