@@ -74,10 +74,15 @@
   <img width="350px" height="250px" src="https://github.com/RioterTrov97/RioterTrov97/blob/main/assets/coder.gif" alt="riotertrov97" />
 </p>
 
-## 🌱 My Latest Projects
+## Recent Projects
 
 
-- [RioterTrov97/portfolio-2023](https://github.com/RioterTrov97/portfolio-2023) - Personal portfolio
-- [RioterTrov97/mini-3D-car-game](https://github.com/RioterTrov97/mini-3D-car-game) - Just a learning exercise from youtube video and adding my own bits and pieces into it.
-- [RioterTrov97/basic-3d-sphere](https://github.com/RioterTrov97/basic-3d-sphere) - Learning to render 3D objects
+- [RioterTrov97/Portfolio](https://github.com/RioterTrov97/Portfolio) - 
+- [RioterTrov97/TV-Redesign](https://github.com/RioterTrov97/TV-Redesign) - A calm, ad-free replacement Home screen for the Google TV Streamer, plus a reversible debloat kit. Open source, no analytics.
+- [RioterTrov97/Sangeet](https://github.com/RioterTrov97/Sangeet) - Music playing ecosystem
 
+---
+
+<p align="center">
+  <sub>Last updated: Monday, 14 December 2026 at 10:40 UTC<br />Refreshed daily by GitHub Actions</sub>
+</p>
